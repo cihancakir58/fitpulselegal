@@ -1,82 +1,366 @@
 <!DOCTYPE html>
-<html lang="tr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FitPulse - Gizlilik Politikası / Privacy Policy</title>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy - FitPulse</title>
+    <meta
+      name="description"
+      content="Privacy Policy for FitPulse: Home Workout & HIIT."
+    />
     <style>
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; background-color: #f4f4f4; }
-        .container { background: #fff; padding: 40px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
-        h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
-        h2 { color: #2980b9; margin-top: 30px; }
-        p { margin-bottom: 15px; }
-        .lang-section { margin-bottom: 50px; }
-        hr { border: 0; height: 1px; background: #ddd; margin: 40px 0; }
+      :root {
+        --bg: #f4f7f4;
+        --card: #ffffff;
+        --text: #1c2823;
+        --muted: #5a6961;
+        --line: #dce4df;
+        --accent: #0d7a5f;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.7;
+      }
+
+      .wrap {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 24px 18px 56px;
+      }
+
+      .topbar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 18px;
+      }
+
+      .topbar a {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      .hero,
+      .section {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 24px;
+        box-shadow: 0 8px 26px rgba(13, 122, 95, 0.05);
+      }
+
+      .section {
+        margin-top: 16px;
+      }
+
+      h1,
+      h2 {
+        line-height: 1.25;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: 34px;
+      }
+
+      h2 {
+        margin: 0 0 12px;
+        font-size: 22px;
+      }
+
+      p,
+      li {
+        color: var(--text);
+      }
+
+      .muted {
+        color: var(--muted);
+      }
+
+      .notice {
+        background: #eef7f3;
+        border-left: 4px solid var(--accent);
+        padding: 14px 16px;
+        border-radius: 12px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+      }
+
+      th,
+      td {
+        text-align: left;
+        vertical-align: top;
+        border-top: 1px solid var(--line);
+        padding: 12px 10px;
+      }
+
+      th {
+        width: 24%;
+      }
+
+      code {
+        background: #eef3f0;
+        border-radius: 6px;
+        padding: 2px 6px;
+      }
+
+      @media (max-width: 720px) {
+        th,
+        td {
+          display: block;
+          width: 100%;
+        }
+
+        th {
+          padding-bottom: 0;
+          border-top: 1px solid var(--line);
+        }
+
+        td {
+          padding-top: 6px;
+          border-top: 0;
+        }
+      }
     </style>
-</head>
-<body>
-    <div class="container">
-        <h1>FitPulse Privacy & Legal / Gizlilik ve Yasal</h1>
+  </head>
+  <body>
+    <main class="wrap">
+      <nav class="topbar" aria-label="Legal navigation">
+        <a href="./index.html">Legal Home</a>
+        <a href="./terms.html">Terms of Use</a>
+        <a href="./privacy-choices.html">Privacy Choices</a>
+      </nav>
 
-        <div class="lang-section" id="en">
-            <h2>Privacy Policy</h2>
-            <p><strong>Last Updated: April 16, 2024</strong></p>
-            <p>FitPulse provides fitness tracking and workout features. We respect your privacy and are committed to protecting your personal data.</p>
-            
-            <h3>1. Data We Collect</h3>
-            <p>FitPulse collects the following data to provide its services:
-                <ul>
-                    <li>Profile info: Age, Gender, Height, Weight (stored locally).</li>
-                    <li>Health data: Steps, Exercise logs, BMI.</li>
-                    <li>Usage data: Interactions with the app via Firebase Analytics.</li>
-                </ul>
-            </p>
+      <section class="hero">
+        <h1>Privacy Policy</h1>
+        <p class="muted">
+          Effective date: April 24, 2026<br />
+          Applies to: FitPulse: Home Workout &amp; HIIT
+        </p>
+        <p>
+          This Privacy Policy explains how FitPulse accesses, uses, stores, and
+          shares information when you use the FitPulse mobile application on iOS
+          or Android.
+        </p>
+      </section>
 
-            <h3>2. Data Storage</h3>
-            <p>Most personal data is stored <strong>locally on your device</strong> using Hive/Shared Preferences. We do not sell your personal health data to third parties.</p>
+      <section class="section">
+        <h2>1. Who this policy applies to</h2>
+        <p>
+          This policy applies to the FitPulse mobile app and the public legal
+          pages published for the app. If you install or use FitPulse, this
+          policy applies to your use of the app.
+        </p>
+      </section>
 
-            <h3>3. Third-Party Services</h3>
-            <p>We use the following third-party services:
-                <ul>
-                    <li><strong>Google AdMob:</strong> For displaying advertisements.</li>
-                    <li><strong>Firebase:</strong> For analytics and stability tracking.</li>
-                </ul>
-            </p>
-
-            <h3>4. Health & Disclaimer</h3>
-            <p>FitPulse is not a medical device. Always consult with a healthcare professional before starting any new exercise program.</p>
+      <section class="section">
+        <h2>2. Developer and contact</h2>
+        <p>
+          App name: <strong>FitPulse</strong><br />
+          Package / bundle identifier used in this project:
+          <code>com.cbilgin.fitpulse</code>
+        </p>
+        <p>
+          Privacy requests and support inquiries can be submitted through the
+          support email address
+          <a href="mailto:cbilginpoh@gmail.com">cbilginpoh@gmail.com</a>.
+        </p>
+        <div class="notice">
+          Please include the app name, platform, and your request details in
+          your email so we can respond more quickly.
         </div>
+      </section>
 
-        <hr>
+      <section class="section">
+        <h2>3. Data we access or process</h2>
+        <table>
+          <tr>
+            <th>Category</th>
+            <td>
+              Health and fitness data, user-provided body metrics, app activity
+              data, device identifiers used by integrated SDKs, and diagnostic
+              or analytics signals if enabled by third-party services.
+            </td>
+          </tr>
+          <tr>
+            <th>Examples</th>
+            <td>
+              Step count, height, weight, workout preferences, reminder
+              settings, selected language, local fitness progress, crash or
+              analytics events, and advertising SDK identifiers where applicable.
+            </td>
+          </tr>
+        </table>
+      </section>
 
-        <div class="lang-section" id="tr">
-            <h2>Gizlilik Politikası</h2>
-            <p><strong>Son Güncelleme: 16 Nisan 2024</strong></p>
-            <p>FitPulse, fitness takibi ve antrenman özellikleri sunar. Gizliliğinize saygı duyuyor ve kişisel verilerinizi korumayı taahhüt ediyoruz.</p>
+      <section class="section">
+        <h2>4. Health and sensitive data</h2>
+        <p>
+          FitPulse may access health-related information such as step count,
+          height, and weight when you choose to grant permission through Apple
+          Health, HealthKit, Health Connect, or other platform-level health
+          integrations available on your device.
+        </p>
+        <ul>
+          <li>
+            Step count may be read to display movement progress and daily
+            activity summaries.
+          </li>
+          <li>
+            Height and weight may be read to prefill or sync body metrics.
+          </li>
+          <li>
+            Height and weight may be written back to Apple Health only when you
+            explicitly choose to sync your profile.
+          </li>
+          <li>
+            Health data is used for app functionality and wellness features, not
+            for advertising or data brokerage.
+          </li>
+        </ul>
+      </section>
 
-            <h3>1. Toplanan Veriler</h3>
-            <p>FitPulse hizmetlerini sunmak için şu verileri toplar:
-                <ul>
-                    <li>Profil bilgileri: Yaş, Cinsiyet, Boy, Kilo (yerel olarak saklanır).</li>
-                    <li>Sağlık verileri: Adım sayısı, Antrenman kayıtları, BMI.</li>
-                    <li>Kullanım verileri: Firebase Analytics üzerinden uygulama etkileşimleri.</li>
-                </ul>
-            </p>
+      <section class="section">
+        <h2>5. Information you provide directly</h2>
+        <p>You may directly enter information such as:</p>
+        <ul>
+          <li>Weight, height, age, gender, and unit preferences.</li>
+          <li>Workout difficulty and reminder settings.</li>
+          <li>Feedback submitted from within the app.</li>
+        </ul>
+      </section>
 
-            <h3>2. Veri Saklama</h3>
-            <p>Çoğu kişisel veri, Hive/Shared Preferences kullanılarak <strong>doğrudan cihazınızda</strong> saklanır. Kişisel sağlık verilerinizi üçüncü taraflara satmayız.</p>
+      <section class="section">
+        <h2>6. How we use information</h2>
+        <ul>
+          <li>To provide workout, wellness, and progress features.</li>
+          <li>To calculate BMI and related body metric summaries.</li>
+          <li>To sync eligible health data with platform health services.</li>
+          <li>To save preferences such as language, reminders, and units.</li>
+          <li>To improve app stability, performance, and usability.</li>
+          <li>To support analytics, diagnostics, and fraud prevention.</li>
+        </ul>
+      </section>
 
-            <h3>3. Üçüncü Taraf Hizmetleri</h3>
-            <p>Şu üçüncü taraf hizmetlerini kullanıyoruz:
-                <ul>
-                    <li><strong>Google AdMob:</strong> Reklam gösterimi için.</li>
-                    <li><strong>Firebase:</strong> Analiz ve stabilite takibi için.</li>
-                </ul>
-            </p>
+      <section class="section">
+        <h2>7. Third-party services and SDKs</h2>
+        <p>
+          Based on the current app project, FitPulse may use third-party SDKs or
+          platform services such as:
+        </p>
+        <ul>
+          <li>Apple Health / HealthKit</li>
+          <li>Google Health Connect or Android health-related permissions</li>
+          <li>Firebase services such as analytics</li>
+          <li>Google Mobile Ads</li>
+        </ul>
+        <p>
+          These providers may process data according to their own privacy
+          notices. You should ensure your store privacy disclosures match your
+          actual SDK configuration in production.
+        </p>
+      </section>
 
-            <h3>4. Sağlık ve Sorumluluk Reddi</h3>
-            <p>FitPulse bir tıbbi cihaz değildir. Yeni bir egzersiz programına başlamadan önce her zaman bir sağlık profesyoneline danışın.</p>
-        </div>
-    </div>
-</body>
+      <section class="section">
+        <h2>8. Sharing of information</h2>
+        <p>We do not describe FitPulse as selling personal data.</p>
+        <p>Information may be shared only as needed for the following reasons:</p>
+        <ul>
+          <li>With platform health services when you authorize syncing.</li>
+          <li>With analytics, diagnostics, or advertising providers integrated into the app.</li>
+          <li>When required by law, regulation, legal process, or to protect rights and safety.</li>
+          <li>As part of a business transfer if ownership of the app changes.</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>9. Data storage and retention</h2>
+        <p>
+          Some FitPulse data is stored locally on your device, including profile
+          and workout preferences. Locally stored information generally remains
+          on your device until you edit it, clear app data, uninstall the app,
+          or request deletion where applicable.
+        </p>
+        <p>
+          Data retained by third-party providers, if any, is subject to their
+          retention schedules and your configuration of those services.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>10. Deletion and user rights</h2>
+        <p>
+          Depending on your device platform and the type of data involved, you
+          may be able to:
+        </p>
+        <ul>
+          <li>Delete local app data by uninstalling the app or clearing app storage.</li>
+          <li>Revoke Apple Health or Health Connect permissions in system settings.</li>
+          <li>Request deletion or privacy help through the privacy choices page.</li>
+        </ul>
+        <p>
+          See <a href="./privacy-choices.html">Privacy Choices</a> for the
+          current request path.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>11. Security</h2>
+        <p>
+          We aim to use reasonable administrative, technical, and organizational
+          measures to protect information processed by the app. However, no
+          system can guarantee absolute security.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>12. Children</h2>
+        <p>
+          FitPulse is not intended to knowingly collect personal information
+          from children in violation of applicable law. If you believe a child
+          has provided personal information through the app, contact us using
+          the mechanism listed above.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>13. Medical disclaimer</h2>
+        <p>
+          FitPulse is a wellness and fitness app. It does not provide medical
+          advice, diagnosis, or treatment. BMI or similar metrics in the app are
+          general wellness references only.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>14. International users</h2>
+        <p>
+          If you use the app outside your home country, your information may be
+          processed in other jurisdictions depending on your device platform,
+          app services, and integrated third-party providers.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>15. Changes to this policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time. The updated
+          version will be posted at this page with a revised effective date.
+        </p>
+      </section>
+    </main>
+  </body>
 </html>
